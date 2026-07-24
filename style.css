@@ -1,0 +1,23 @@
+/* h1{
+    color:red;
+}
+h2{
+    color:blue;
+} */
+ /* selectors(class,id,element,universal) */
+.va{
+    color: aqua;
+    background-color: red;
+}
+.al{
+    /* color: blueviolet; */
+    border: 4px solid red;  
+    padding: 10px 20px 20px;
+}
+/* . indicates class and # indicates id */
+.zo{
+    color: brown;
+}
+.lu{
+    color: pink;
+}

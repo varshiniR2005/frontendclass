@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: aliceblue;
+    margin: 0;
+    background: #f4f7fb;
+    color: #253238;
+}
+header{
+    background: rgb(76, 47, 47);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+main{
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+section{
+    background: #fdf4f4;
+    border-radius: 13px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 15px rgba(17, 25, 43, 0.08);
+}
+section h1{
+    color: rgb(99, 45, 45);
+    font-size: 25px;
+    margin-top: 0;
+}
+footer{
+    text-align: center;
+    padding: 20px;
+    color: #fff;
+    background:rgb(76, 47, 47);
+
+}
